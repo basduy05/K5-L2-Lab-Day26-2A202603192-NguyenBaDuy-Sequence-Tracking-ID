@@ -2,7 +2,7 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm: Nhom-Day26-L2 *(cập nhật đúng mã nhóm nếu lớp cấp số nhóm)*
+- Tên nhóm: T005 - Crack The Egg
 - Lớp / Level: L2
 - Repo nhóm: `K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID`
 

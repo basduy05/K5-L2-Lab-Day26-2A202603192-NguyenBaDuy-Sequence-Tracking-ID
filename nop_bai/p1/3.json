@@ -1,0 +1,3993 @@
+[
+  {
+    "version": 0,
+    "tags": [],
+    "shapes": [
+      {
+        "frame": 9,
+        "label": "Pedestrian",
+        "points": [
+          14.413661068645862,
+          -8.269871922095888,
+          -0.7865276000034869,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6173856107669702,
+          1.7123926025574205,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "Pedestrian",
+        "points": [
+          14.955285542446312,
+          -5.074310637562927,
+          -0.870313805575268,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6423584473229853,
+          1.8778886618831114,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "Pedestrian",
+        "points": [
+          14.858839213133255,
+          -5.9785068533341095,
+          -0.9403138282250331,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6423584473229853,
+          1.8778886618831114,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "Pedestrian",
+        "points": [
+          14.745240645435072,
+          -6.755292294441183,
+          -0.920313817496197,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6423584473229853,
+          1.8778886618831114,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "Pedestrian",
+        "points": [
+          14.782253651222316,
+          -7.392023364181893,
+          -0.756313812966244,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6423584473229853,
+          1.8778886618831114,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "Car",
+        "points": [
+          15.744571636205155,
+          6.07923311071843,
+          -1.0031847343302056,
+          0.0,
+          0.0,
+          0.0,
+          3.623162772445441,
+          1.5811168761301468,
+          1.4251837319154872,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "Car",
+        "points": [
+          23.85804346070634,
+          6.133309512102339,
+          -0.7991011108038194,
+          0.0,
+          0.0,
+          -3.077180492142221,
+          3.9442286601581062,
+          1.812322436988797,
+          1.5849264661707532,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "Car",
+        "points": [
+          34.040818430119515,
+          3.458263678967285,
+          -0.42156572386501634,
+          0.0,
+          0.0,
+          3.1235717983284377,
+          4.230537787217752,
+          2.0372796082761155,
+          1.7894329855038082,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "Pedestrian",
+        "points": [
+          32.9081511121885,
+          -3.770449709659696,
+          -0.8688404968196771,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6616171832619456,
+          1.867201545548629,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "Pedestrian",
+        "points": [
+          33.23115145466594,
+          -4.5620682348833785,
+          -0.95684049634284,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6616171832619456,
+          1.867201545548629,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "Pedestrian",
+        "points": [
+          32.97467001561288,
+          -5.315764927552922,
+          -0.9068405142242334,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6616171832619456,
+          1.867201545548629,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "Cyclist",
+        "points": [
+          21.397547842706317,
+          4.086803530139904,
+          -0.8479479684428265,
+          0.0,
+          0.0,
+          -2.9319197386364313,
+          2.2947976878612986,
+          0.6531791907514615,
+          1.7167630054999283,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "Pedestrian",
+        "points": [
+          23.312552799829838,
+          8.489138074760403,
+          -0.8720572162696467,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "Pedestrian",
+        "points": [
+          23.41149739222929,
+          8.161624371559041,
+          -0.8720572162696467,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 9,
+        "label": "Truck",
+        "points": [
+          34.10330677121226,
+          0.3500000238418579,
+          -0.4113184234294782,
+          0.0,
+          0.0,
+          0.0,
+          8.106613542424528,
+          2.681380317940202,
+          2.7272946881187226,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "Pedestrian",
+        "points": [
+          14.746833593456827,
+          -8.27206930465871,
+          -0.8523549542443084,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6045466784475665,
+          1.6995536686873212,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "Pedestrian",
+        "points": [
+          15.287096145072333,
+          -5.096736783175313,
+          -0.8549834317956317,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6469967899233695,
+          1.8614874824480976,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "Pedestrian",
+        "points": [
+          15.17281044508265,
+          -5.9921261677200865,
+          -0.8749834425244678,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6469967899233695,
+          1.8614874824480976,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "Pedestrian",
+        "points": [
+          15.073079956326577,
+          -6.739661620172304,
+          -0.9549834258351673,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6469967899233695,
+          1.8614874824480976,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "Pedestrian",
+        "points": [
+          15.082631133106634,
+          -7.3846861065813325,
+          -0.994983417490517,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6469967899233695,
+          1.8614874824480976,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "Pedestrian",
+        "points": [
+          22.181521663013854,
+          -9.151086330776314,
+          -0.8552460700491399,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6598361440662858,
+          1.8930648474263319,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "Car",
+        "points": [
+          15.775054770505445,
+          6.064454375643594,
+          -1.099063020094742,
+          0.0,
+          0.0,
+          0.0,
+          3.6250918084455566,
+          1.5752729125630267,
+          1.443270845732657,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "Car",
+        "points": [
+          23.87587547817378,
+          6.126712817332948,
+          -0.8310854216719579,
+          0.0,
+          0.0,
+          -3.077180492142221,
+          3.9716939982479613,
+          1.778261435641456,
+          1.5725705502292777,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "Car",
+        "points": [
+          32.0725301883975,
+          3.482619032488876,
+          -0.660166201945941,
+          0.0,
+          0.0,
+          3.1235717983284377,
+          4.329580407072519,
+          2.0594578997506043,
+          1.8282036993955966,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "Pedestrian",
+        "points": [
+          32.57076652368314,
+          -3.7585682401770484,
+          -0.9752460897186727,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6598361440662858,
+          1.8930648474263319,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "Pedestrian",
+        "points": [
+          32.8193581347315,
+          -4.549504052122061,
+          -0.9982460618236989,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6598361440662858,
+          1.8930648474263319,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "Pedestrian",
+        "points": [
+          32.78411027516055,
+          -5.299891288921517,
+          -0.940246063492629,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6598361440662858,
+          1.8930648474263319,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "Cyclist",
+        "points": [
+          20.047547842706315,
+          4.086803530139904,
+          -0.9179479910925915,
+          0.0,
+          0.0,
+          -2.9319197386364313,
+          2.2947976878612986,
+          0.6531791907514615,
+          1.7167630054999283,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "Pedestrian",
+        "points": [
+          23.61255279982984,
+          8.489138074760403,
+          -0.822057219249879,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "Pedestrian",
+        "points": [
+          23.711497392229287,
+          8.161624371559041,
+          -0.832057224614297,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 10,
+        "label": "Truck",
+        "points": [
+          35.00330677121226,
+          0.4099999964237213,
+          -0.4113184234294782,
+          0.0,
+          0.0,
+          0.0,
+          8.106613542424528,
+          2.681380317940202,
+          2.7272946881187226,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "Pedestrian",
+        "points": [
+          15.080006118267793,
+          -8.384266687221535,
+          -1.028182278086761,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.5917077461281628,
+          1.686714734817222,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "Pedestrian",
+        "points": [
+          15.618906747698354,
+          -5.1191629287876985,
+          -0.7996530514594845,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6516351325237537,
+          1.845086303013084,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "Pedestrian",
+        "points": [
+          15.336781677032045,
+          -6.005745482106063,
+          -0.8696530592080883,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6516351325237537,
+          1.845086303013084,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "Pedestrian",
+        "points": [
+          15.400919267218079,
+          -6.504030945903425,
+          -0.889653040134602,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6516351325237537,
+          1.845086303013084,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "Pedestrian",
+        "points": [
+          15.383008614990949,
+          -6.827348848980773,
+          -0.889653040134602,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6516351325237537,
+          1.845086303013084,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "Pedestrian",
+        "points": [
+          22.389144935564868,
+          -9.128237337741522,
+          -0.8636516431593934,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6580551048706259,
+          1.9189281493040349,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "Car",
+        "points": [
+          15.805537904805735,
+          6.049675640568758,
+          -1.1649413344695079,
+          0.0,
+          0.0,
+          0.0,
+          3.6270208444456724,
+          1.5694289489959068,
+          1.461357959549827,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "Car",
+        "points": [
+          23.89370749564122,
+          6.120116122563557,
+          -0.8370697692565576,
+          0.0,
+          0.0,
+          -3.077180492142221,
+          3.999159336337816,
+          1.7442004342941146,
+          1.5602146342878023,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "Car",
+        "points": [
+          31.15424194667548,
+          3.5069743860104676,
+          -0.6567666850634581,
+          0.0,
+          0.0,
+          3.1235717983284377,
+          4.428623026927285,
+          2.0816361912250927,
+          1.866974413287385,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "Pedestrian",
+        "points": [
+          32.233381935177775,
+          -3.746686770694401,
+          -0.9836516628289261,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6580551048706259,
+          1.9189281493040349,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "Pedestrian",
+        "points": [
+          32.40756481479707,
+          -4.536939869360745,
+          -1.0076516518616714,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6580551048706259,
+          1.9189281493040349,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "Pedestrian",
+        "points": [
+          32.29355053470822,
+          -5.28401765029011,
+          -1.0236516544842758,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6580551048706259,
+          1.9189281493040349,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "Cyclist",
+        "points": [
+          18.847547842706312,
+          4.086803530139904,
+          -0.9179479910925915,
+          0.0,
+          0.0,
+          -2.9319197386364313,
+          2.2947976878612986,
+          0.6531791907514615,
+          1.7167630054999283,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "Pedestrian",
+        "points": [
+          23.91255279982984,
+          8.269138074760402,
+          -0.8260572124549495,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "Pedestrian",
+        "points": [
+          23.86149739222929,
+          8.161624371559041,
+          -0.8520572204419719,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 11,
+        "label": "Truck",
+        "points": [
+          35.90330677121226,
+          0.32499998807907104,
+          -0.4113184234294782,
+          0.0,
+          0.0,
+          0.0,
+          8.106613542424528,
+          2.681380317940202,
+          2.7272946881187226,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "Pedestrian",
+        "points": [
+          15.413178643078759,
+          -8.276464069784359,
+          -0.877562379121089,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.5788688138087591,
+          1.6738758009471226,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "occlusion",
+            "value": "0"
+          },
+          {
+            "name": "truncated",
+            "value": "không"
+          },
+          {
+            "name": "uncertain",
+            "value": "không"
+          },
+          {
+            "name": "gid",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "Pedestrian",
+        "points": [
+          15.950717350324375,
+          -5.141589074400084,
+          -0.8131080511050409,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6562734751241379,
+          1.8286851235780701,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "occlusion",
+            "value": "0"
+          },
+          {
+            "name": "truncated",
+            "value": "không"
+          },
+          {
+            "name": "uncertain",
+            "value": "không"
+          },
+          {
+            "name": "gid",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "Pedestrian",
+        "points": [
+          15.80075290898144,
+          -6.01936479649204,
+          -0.8144579550085771,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6562734751241379,
+          1.8286851235780701,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "occlusion",
+            "value": "0"
+          },
+          {
+            "name": "truncated",
+            "value": "không"
+          },
+          {
+            "name": "uncertain",
+            "value": "không"
+          },
+          {
+            "name": "gid",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "Pedestrian",
+        "points": [
+          15.728758578109586,
+          -6.708400271634545,
+          -0.7901246927321587,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6562734751241379,
+          1.8286851235780701,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "occlusion",
+            "value": "0"
+          },
+          {
+            "name": "truncated",
+            "value": "không"
+          },
+          {
+            "name": "uncertain",
+            "value": "không"
+          },
+          {
+            "name": "gid",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "Pedestrian",
+        "points": [
+          15.68338609687527,
+          -7.370011591380213,
+          -0.8854798853939473,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6562734751241379,
+          1.8286851235780701,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "occlusion",
+            "value": "0"
+          },
+          {
+            "name": "truncated",
+            "value": "không"
+          },
+          {
+            "name": "uncertain",
+            "value": "không"
+          },
+          {
+            "name": "gid",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "Pedestrian",
+        "points": [
+          22.446768208115884,
+          -9.105388344706729,
+          -0.7811050228936658,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "occlusion",
+            "value": "0"
+          },
+          {
+            "name": "truncated",
+            "value": "không"
+          },
+          {
+            "name": "uncertain",
+            "value": "không"
+          },
+          {
+            "name": "gid",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "Car",
+        "points": [
+          15.83602103910603,
+          6.034896905493921,
+          -1.1126017056346837,
+          0.0,
+          0.0,
+          0.0,
+          3.628949880445788,
+          1.5635849854287867,
+          1.4794450733669968,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "occlusion",
+            "value": "0"
+          },
+          {
+            "name": "truncated",
+            "value": "không"
+          },
+          {
+            "name": "uncertain",
+            "value": "không"
+          },
+          {
+            "name": "gid",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "Car",
+        "points": [
+          23.911539513108657,
+          6.1135194277941665,
+          -0.9920307984879733,
+          0.0,
+          0.0,
+          -3.077180492142221,
+          4.026624674427671,
+          1.7101394329467736,
+          1.5478587183463268,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "occlusion",
+            "value": "0"
+          },
+          {
+            "name": "truncated",
+            "value": "không"
+          },
+          {
+            "name": "uncertain",
+            "value": "không"
+          },
+          {
+            "name": "gid",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "Car",
+        "points": [
+          30.23595370495346,
+          3.5313297395320586,
+          -0.7451956684372657,
+          0.0,
+          0.0,
+          3.1235717983284377,
+          4.527665646782052,
+          2.1038144826995815,
+          1.9057451271791732,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "occlusion",
+            "value": "0"
+          },
+          {
+            "name": "truncated",
+            "value": "không"
+          },
+          {
+            "name": "uncertain",
+            "value": "không"
+          },
+          {
+            "name": "gid",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "Pedestrian",
+        "points": [
+          31.745997346672418,
+          -3.7348053012117535,
+          -0.8752304109012268,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "occlusion",
+            "value": "0"
+          },
+          {
+            "name": "truncated",
+            "value": "không"
+          },
+          {
+            "name": "uncertain",
+            "value": "không"
+          },
+          {
+            "name": "gid",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "Pedestrian",
+        "points": [
+          31.95299079425589,
+          -5.268144011658705,
+          -0.8945183380912041,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "occlusion",
+            "value": "0"
+          },
+          {
+            "name": "truncated",
+            "value": "không"
+          },
+          {
+            "name": "uncertain",
+            "value": "không"
+          },
+          {
+            "name": "gid",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "Cyclist",
+        "points": [
+          17.347547842706316,
+          3.9768035301399043,
+          -0.9596843390582788,
+          0.0,
+          0.0,
+          -2.9319197386364313,
+          2.2947976878612986,
+          0.6531791907514615,
+          1.7167630054999283,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "occlusion",
+            "value": "0"
+          },
+          {
+            "name": "truncated",
+            "value": "không"
+          },
+          {
+            "name": "uncertain",
+            "value": "không"
+          },
+          {
+            "name": "gid",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "Pedestrian",
+        "points": [
+          23.91255279982984,
+          8.599138074760402,
+          -0.8940225757615204,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "occlusion",
+            "value": "0"
+          },
+          {
+            "name": "truncated",
+            "value": "không"
+          },
+          {
+            "name": "uncertain",
+            "value": "không"
+          },
+          {
+            "name": "gid",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "frame": 12,
+        "label": "Pedestrian",
+        "points": [
+          23.86149739222929,
+          8.051624371559042,
+          -0.8363602351617124,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "occlusion",
+            "value": "0"
+          },
+          {
+            "name": "truncated",
+            "value": "không"
+          },
+          {
+            "name": "uncertain",
+            "value": "không"
+          },
+          {
+            "name": "gid",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "Pedestrian",
+        "points": [
+          15.596351167889724,
+          -8.278661452347182,
+          -0.8820096348309777,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.5788688138087591,
+          1.6738758009471226,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "Pedestrian",
+        "points": [
+          16.282527952950396,
+          -5.16401522001247,
+          -0.8043226586063619,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6562734751241379,
+          1.8286851235780701,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "Pedestrian",
+        "points": [
+          16.114724140930836,
+          -6.032984110878017,
+          -0.8843226568182225,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6562734751241379,
+          1.8286851235780701,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "Pedestrian",
+        "points": [
+          16.05659788900109,
+          -6.692769597365666,
+          -0.7443226711233373,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6562734751241379,
+          1.8286851235780701,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "Pedestrian",
+        "points": [
+          15.983763578759586,
+          -7.362674333779653,
+          -0.8293226645668264,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6562734751241379,
+          1.8286851235780701,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "Pedestrian",
+        "points": [
+          22.9543914806669,
+          -9.082539351671935,
+          -0.832057224614297,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "Car",
+        "points": [
+          15.71650417340632,
+          6.020118170419085,
+          -1.2408196393075308,
+          0.0,
+          0.0,
+          0.0,
+          3.628949880445788,
+          1.5635849854287867,
+          1.4794450733669968,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "Car",
+        "points": [
+          23.929371530576095,
+          6.106922733024776,
+          -0.8980540643890699,
+          0.0,
+          0.0,
+          -3.077180492142221,
+          4.026624674427671,
+          1.7101394329467736,
+          1.5478587183463268,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "Car",
+        "points": [
+          28.86766546323144,
+          3.5556850930536497,
+          -0.6893671666312545,
+          0.0,
+          0.0,
+          3.1235717983284377,
+          4.527665646782052,
+          2.1038144826995815,
+          1.9057451271791732,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "Pedestrian",
+        "points": [
+          31.558612758167055,
+          -3.722923831729106,
+          -0.9620572347470866,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "Pedestrian",
+        "points": [
+          31.7339781749282,
+          -4.51181150383811,
+          -0.9920572359391795,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "Pedestrian",
+        "points": [
+          31.762431053803557,
+          -5.252270373027299,
+          -1.0020572264024363,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "Cyclist",
+        "points": [
+          15.847547842706314,
+          3.8668035301399044,
+          -0.9579479827479412,
+          0.0,
+          0.0,
+          -2.9319197386364313,
+          2.2947976878612986,
+          0.6531791907514615,
+          1.7167630054999283,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "Pedestrian",
+        "points": [
+          23.91255279982984,
+          8.379138074760402,
+          -0.822057219249879,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "Pedestrian",
+        "points": [
+          24.011497392229288,
+          8.161624371559041,
+          -0.9130572099515544,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 13,
+        "label": "Truck",
+        "points": [
+          37.703306771212254,
+          0.32499998807907104,
+          -0.4113184234294782,
+          0.0,
+          0.0,
+          0.0,
+          8.106613542424528,
+          2.681380317940202,
+          2.7272946881187226,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "Pedestrian",
+        "points": [
+          15.929523692700688,
+          -8.280858834910005,
+          -0.6440096293473504,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.5788688138087591,
+          1.6738758009471226,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "Pedestrian",
+        "points": [
+          16.614338555576417,
+          -5.186441365624855,
+          -0.6743226633747335,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6562734751241379,
+          1.8286851235780701,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "Pedestrian",
+        "points": [
+          16.42869537288023,
+          -5.9366034252639945,
+          -0.7543226615865941,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6562734751241379,
+          1.8286851235780701,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "Pedestrian",
+        "points": [
+          16.384437199892595,
+          -6.677138923096786,
+          -0.6743226633747335,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6562734751241379,
+          1.8286851235780701,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "Pedestrian",
+        "points": [
+          16.284141060643904,
+          -7.355337076179093,
+          -0.6493226648648496,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6562734751241379,
+          1.8286851235780701,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "Pedestrian",
+        "points": [
+          23.312014753217912,
+          -9.059690358637141,
+          -0.7220572252103434,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "Car",
+        "points": [
+          15.746987307706611,
+          6.005339435344249,
+          -1.0808196726861319,
+          0.0,
+          0.0,
+          0.0,
+          3.628949880445788,
+          1.5635849854287867,
+          1.4794450733669968,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "Car",
+        "points": [
+          23.947203548043532,
+          6.100326038255385,
+          -0.813054085846742,
+          0.0,
+          0.0,
+          -3.077180492142221,
+          4.026624674427671,
+          1.7101394329467736,
+          1.5478587183463268,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "Car",
+        "points": [
+          27.49937722150942,
+          3.5800404465752407,
+          -0.567367168985638,
+          0.0,
+          0.0,
+          3.1235717983284377,
+          4.527665646782052,
+          2.1038144826995815,
+          1.9057451271791732,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "Pedestrian",
+        "points": [
+          31.37122816966169,
+          -3.711042362246458,
+          -0.8450572211572276,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "Pedestrian",
+        "points": [
+          31.472184854993763,
+          -4.499247321076792,
+          -0.8720572162696467,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "Pedestrian",
+        "points": [
+          31.571871313351224,
+          -5.2363967343958935,
+          -0.7620572168656932,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "Cyclist",
+        "points": [
+          15.697547842706314,
+          3.9768035301399043,
+          -0.8079479767874768,
+          0.0,
+          0.0,
+          -2.9319197386364313,
+          2.2947976878612986,
+          0.6531791907514615,
+          1.7167630054999283,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "Pedestrian",
+        "points": [
+          24.212552799829837,
+          8.269138074760402,
+          -0.6920572202929602,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "Pedestrian",
+        "points": [
+          24.161497392229286,
+          8.27162437155904,
+          -0.7000572178789721,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 14,
+        "label": "Truck",
+        "points": [
+          38.803306771212256,
+          0.33000001311302185,
+          -0.4113184234294782,
+          0.0,
+          0.0,
+          0.0,
+          8.106613542424528,
+          2.681380317940202,
+          2.7272946881187226,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "Pedestrian",
+        "points": [
+          16.11269621751165,
+          -8.063056217472827,
+          -0.30436858821125623,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.5788688138087591,
+          1.6738758009471226,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "Pedestrian",
+        "points": [
+          16.796149158202436,
+          -5.098867511237241,
+          -0.3420191465333148,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6562734751241379,
+          1.8286851235780701,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "Pedestrian",
+        "points": [
+          16.742666604829626,
+          -5.730222739649972,
+          -0.4194794844155266,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6562734751241379,
+          1.8286851235780701,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "Pedestrian",
+        "points": [
+          16.7122765107841,
+          -6.551508248827906,
+          -0.3312374040704509,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6562734751241379,
+          1.8286851235780701,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "Pedestrian",
+        "points": [
+          16.584518542528222,
+          -7.237999818578533,
+          -0.32137710091190386,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.6562734751241379,
+          1.8286851235780701,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "Pedestrian",
+        "points": [
+          23.369638025768925,
+          -8.926841365602348,
+          -0.3918226073777836,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "Car",
+        "points": [
+          15.627470442006903,
+          5.990560700269413,
+          -0.7537920844997684,
+          0.0,
+          0.0,
+          0.0,
+          3.628949880445788,
+          1.5635849854287867,
+          1.4794450733669968,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "Car",
+        "points": [
+          23.66503556551097,
+          6.203729343485994,
+          -0.4802524066409345,
+          0.0,
+          0.0,
+          -3.077180492142221,
+          4.026624674427671,
+          1.7101394329467736,
+          1.5478587183463268,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "Car",
+        "points": [
+          26.1310889797874,
+          3.6043958000968317,
+          -0.22945639993413247,
+          0.0,
+          0.0,
+          3.1235717983284377,
+          4.527665646782052,
+          2.1038144826995815,
+          1.9057451271791732,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "Pedestrian",
+        "points": [
+          31.03384358115633,
+          -3.5891608927638106,
+          -0.49864587111984604,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "Pedestrian",
+        "points": [
+          31.060391535059328,
+          -4.486683138315475,
+          -0.5485249212985777,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "Pedestrian",
+        "points": [
+          31.231311572898893,
+          -5.000523095764488,
+          -0.4183253408825446,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "Cyclist",
+        "points": [
+          14.947547842706314,
+          4.086803530139904,
+          -0.4579479767874768,
+          0.0,
+          0.0,
+          -2.9319197386364313,
+          2.2947976878612986,
+          0.6531791907514615,
+          1.7167630054999283,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "Pedestrian",
+        "points": [
+          24.212552799829837,
+          8.489138074760403,
+          -0.34205722029296026,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "Pedestrian",
+        "points": [
+          24.311497392229285,
+          8.491624371559041,
+          -0.35005721787897215,
+          0.0,
+          0.0,
+          0.016329368687157782,
+          0.9133407968335436,
+          0.656274065674966,
+          1.9447914511817377,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      },
+      {
+        "frame": 15,
+        "label": "Truck",
+        "points": [
+          39.50330677121231,
+          0.46000000834465027,
+          -0.4113184234294782,
+          0.0,
+          0.0,
+          0.0,
+          8.106613542424528,
+          2.681380317940202,
+          2.7272946881187226,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type": "cuboid",
+        "source": "manual",
+        "group": 0,
+        "rotation": 0.0,
+        "occluded": false,
+        "outside": false,
+        "z_order": 0,
+        "attributes": [
+          {
+            "name": "uncertain",
+            "value": "có"
+          }
+        ]
+      }
+    ],
+    "tracks": [],
+    "intervals": []
+  }
+]

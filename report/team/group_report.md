@@ -58,7 +58,7 @@ Hùng ghi lại 15 chỗ lệch ở frame 9 và 15 tại `030c8bd`. Cường ph�
 
 Nhóm cho biết đã chỉnh tay vị trí và kích thước các khối rồi xuất lại 15 tệp JSON. So với bản trước, lớp, góc xoay và ID đều giữ nguyên. Bản trước khi rà phạm vi 40 m có [310 cuboid Phase 1](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/ee61218dc7bd8cd7c7b3a6008e4505c3dd76352a/nop_bai/p1/nhom.json) và [20 track Phase 2](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/ee61218dc7bd8cd7c7b3a6008e4505c3dd76352a/nop_bai/p2/nhom.json).
 
-Lần xuất này cũng thay các tệp trong `goc/` và `phase1-review/`. Trong bốn tệp, trường `source` chuyển từ `auto` sang `manual` ở 589 cuboid và 17 track, tính cả các bản lưu trùng nhau. [Danh sách rà soát](../../auto_labels_review.csv) thuộc bản trước. Để đối chiếu nguồn nhãn ban đầu, xem các bản lưu trong bảng trên.
+Lần xuất này cũng thay các tệp trong `goc/` và `phase1-review/`. Trong bốn tệp, trường `source` chuyển từ `auto` sang `manual` ở 589 cuboid và 17 track, tính cả các bản lưu trùng nhau. Để đối chiếu nguồn nhãn ban đầu, xem các bản lưu trong bảng trên.
 
 ### Kiểm tra phạm vi 40 m
 

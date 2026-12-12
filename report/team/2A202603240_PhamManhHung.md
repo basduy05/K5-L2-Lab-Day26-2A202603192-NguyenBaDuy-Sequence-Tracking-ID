@@ -1,33 +1,31 @@
 # Báo cáo cá nhân — Phạm Mạnh Hùng - 2A202603240
 
-> BẢN NHÁP soạn từ lịch sử git. Phạm Mạnh Hùng cần tự kiểm tra, điền các chỗ `[CẦN TỰ ĐIỀN]` rồi xóa dòng này.
-
 ## 1. Thông tin thành viên
 
 - Họ tên: Phạm Mạnh Hùng
 - MSSV: 2A202603240
-- Email: [CẦN TỰ ĐIỀN]
+- Email: không công khai
 - STT trong nhóm: 4
 - Khúc phụ trách (frame): 15–24
 - Vai trò trong nhóm: QC, viết báo cáo
 
 ## 2. Phần việc phụ trách
 
-Nộp `goc/4.json` và `4.json` (`030c8bd`), đồng bộ frame 9 và 15, ghi biên bản kiểm chéo và báo cáo nhóm lần đầu (`47296a6`).
+Phụ trách khúc 15–24, đồng bộ frame gối, ghi biên bản kiểm chéo và báo cáo nhóm lần đầu (`030c8bd`, `47296a6`).
 
 ## 3. Đóng góp cụ thể
 
-- **Hiệu chỉnh (frame 0 và 12):** [CẦN TỰ ĐIỀN]
-- **Phase 1 (cuboid):** [CẦN TỰ ĐIỀN: đã gán gì, frame nào]
-- **Kiểm chéo & sửa lỗi:** [CẦN TỰ ĐIỀN]
-- **Phase 2 (tracking & `gid`):** [CẦN TỰ ĐIỀN]
+- **Hiệu chỉnh (frame 0 và 12):** Có frame 0 và 12 trong `goc/4.json`, lần lượt 17 và 11 khối.
+- **Phase 1 (cuboid):** `goc/4.json` có 84 khối ở frame 15–24. Tệp có tổng cộng 112 khối. Bản cuối có 87 khối.
+- **Kiểm chéo & sửa lỗi:** Đo 15 chỗ lệch ở frame 9 và 15, đồng bộ theo `3.json` và ghi vào `KIEM_CHEO.md`. Sau đó STT 3 thống nhất kích thước frame 16–24.
+- **Phase 2 (tracking & `gid`):** Khi đối chiếu Phase 2, nhóm dùng bản nháp chung tại `c879875` vì chưa có bản xuất riêng trong `goc/`.
 
 ## 4. Bằng chứng
 
-- Bản gốc cá nhân: `nop_bai/p1/goc/4.json`; Phase 2 `goc/4.json` chưa có trong repo
-- Bản sau thống nhất: `nop_bai/p1/4.json`, `nop_bai/p2/4.json`
-- Ghi nhận khác: `QUYET_DINH.md`, `SO_ID.csv`, `KIEM_CHEO.md`
+- [Bản gốc Phase 1](../../nop_bai/p1/goc/4.json) và [bản nháp chung Phase 2 dùng để đối chiếu](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/c879875c857062195d0787f65330f3e586537189/nop_bai/p2/4.json).
+- Bản sau thống nhất gồm [Phase 1](../../nop_bai/p1/4.json) và [Phase 2](../../nop_bai/p2/4.json).
+- Xem thêm [sổ quyết định](../../QUYET_DINH.md), [sổ ID](../../SO_ID.csv), [biên bản kiểm chéo](../../KIEM_CHEO.md) và [báo cáo nhóm](group_report.md).
 
 ## 5. Tự đánh giá và bài học rút ra
 
-[CẦN TỰ ĐIỀN]
+Khúc này gán đúng xe VW là `Van` và đúng hướng ba người ở xa ngay từ đầu. Điểm cần sửa là chiều cao xe VW và kích thước người thay đổi giữa các frame. Bài học là chốt kích thước ở frame thấy rõ nhất.

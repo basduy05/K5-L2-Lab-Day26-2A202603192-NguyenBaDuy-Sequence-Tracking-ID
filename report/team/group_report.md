@@ -52,7 +52,7 @@ Bốn tệp sau được chép nguyên vẹn từ bản lưu `nop_bai.zip` sau m
 
 Nhóm chia 25 frame thành bốn khúc, lần lượt giao cho Duy, Nhật Anh, Cường và Hùng. Hai bạn phụ trách hai khúc liền nhau có chung một frame để so kết quả. Ở frame 9, Nhật Anh ghi nhận ba người đã ra khỏi ảnh camera nhưng một xe đỗ vẫn cần giữ lại. Nhóm chọn bản của Cường làm mốc cho frame này và ghi lý do trong [sổ quyết định](../../QUYET_DINH.md).
 
-Hùng ghi lại 15 chỗ lệch ở frame 9 và 15 tại `030c8bd`. Cường phụ trách đồng bộ bốn khúc. Ở [bản trước](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/95befb73fe26a87d43d130eca46edc12baf47293/report/team/group_report.md#L55), nhóm dùng script để đối chiếu đám mây điểm với ảnh camera, chỉnh cuboid và dựng lại track. Theo Cường, Coach đã cho phép sửa trực tiếp cuboid. Nhóm không dùng nhãn KITTI hay mô hình nhận diện vật.
+Hùng ghi lại 15 chỗ lệch ở frame 9 và 15 tại `030c8bd`. Cường phụ trách đồng bộ bốn khúc. Ở [bản trước](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/95befb73fe26a87d43d130eca46edc12baf47293/report/team/group_report.md#L55), quy trình đồng bộ tự động đối chiếu đám mây điểm với ảnh camera, chỉnh cuboid và dựng lại track. Theo Cường, Coach đã cho phép sửa trực tiếp cuboid. Nhóm không dùng nhãn KITTI hay mô hình nhận diện vật.
 
 ### Bản xuất lại ngày 12/12/2026
 
@@ -62,7 +62,7 @@ Lần xuất này cũng thay các tệp trong `goc/` và `phase1-review/`. Trong
 
 ### Kiểm tra phạm vi 40 m
 
-Bản sửa dùng script để đếm điểm LiDAR trong từng khối theo khoảng cách ngang từ gốc tọa độ. Với vật nằm vắt qua ranh giới, bản sửa giữ khối khi có ít nhất 10 điểm trong bán kính 40 m. Chín khối có tâm ngoài ranh giới vẫn có từ 25 đến 545 điểm trong vùng.
+Với mỗi khối cắt qua ranh giới 40 m, nhóm đếm các điểm LiDAR bên trong khối có khoảng cách ngang tới gốc tọa độ không quá 40 m. Nhóm giữ khối nếu có ít nhất 10 điểm thỏa điều kiện này. Chín khối có tâm ngoài ranh giới vẫn có từ 25 đến 545 điểm trong vùng.
 
 Ở khúc 15–24, hai người đi bộ ở xa và xe buýt từ frame 20 đều nằm hoàn toàn ngoài vùng. Phase 1 giảm 13 khối người và 5 khối xe. Phase 2 bỏ hai track người, đặt `Outside` cho xe buýt tại frame 20 và đổi mã xe nhỏ từ 20 sang 18 để dãy ID liên tục. Các khối giữ lại vẫn có tọa độ, kích thước và hướng như trước. Xem [biên bản kiểm chéo](../../KIEM_CHEO.md).
 

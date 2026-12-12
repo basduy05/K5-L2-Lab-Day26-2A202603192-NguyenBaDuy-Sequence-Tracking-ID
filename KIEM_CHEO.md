@@ -17,5 +17,18 @@
 | 1 | Đối chiếu tệp STT 3-4 | 15 | Pedestrian tại (24.4; 9.0) m | kích thước lệch quá 15% | Đồng bộ `p1/4.json` theo `p1/3.json` |
 | 1 | Đối chiếu tệp STT 3-4 | 15 | Car tại (31.3; 6.7) m | kích thước lệch quá 15% | Đồng bộ `p1/4.json` theo `p1/3.json` |
 | 1 | Đối chiếu tệp STT 3-4 | 15 | Truck tại (39.2; 0.3) m | kích thước lệch quá 15% | Đồng bộ `p1/4.json` theo `p1/3.json` |
+| 1 | Rà bằng script → STT 1, 2 | 1–8 | VW xanh lam | Khối lệch khỏi xe khoảng 1–2 m, thiếu ở frame 1 và 5, sai lớp | Đặt lại theo mặt trước xe, đổi `Van`, hướng 180° |
+| 1 | Rà bằng script → STT 1, 2 | 0–8 | Người đạp xe | Thiếu ở frame 0–7 dù có 34–107 điểm; frame 8 lệch khoảng 1 m | Thêm và đặt lại theo đám điểm |
+| 1 | Rà bằng script → STT 1, 2 | 0–8 | Nhóm 3 người ở xa | Hướng ngược 180°; thiếu cả ba ở frame 0 | Xoay 180°, thêm ở frame 0 |
+| 1 | Rà bằng script → STT 1 | 0–5 | Cặp người sau dãy xe đỗ | Thiếu | Thêm, `occlusion` theo phần bị che |
+| 1 | Rà bằng script → STT 1 | 0–5 | Mercedes đỗ thứ hai | Hướng ngược với các frame sau | Xoay về khoảng -175° |
+| 1 | Rà bằng script → STT 1, 2 | 0–8 | Xe đen đỗ thứ ba | Thiếu | Thêm, trừ frame 7 chỉ có 8 điểm |
+| 1 | Rà bằng script → STT 2 | 5–8 | Người ở mép phải | Đã ra khỏi ảnh camera | Bỏ 5 khối |
+| 1 | Rà bằng script → STT 4 | 16–24 | Xe buýt, 5 người, VW | Kích thước khác với frame 15 | Đưa về một cỡ cho mỗi vật |
+| 1 | Rà bằng script → STT 4 | 17–18 | Hai người ở xa, xe nhỏ xa nhất | Đủ 10 điểm nhưng chưa gán | Thêm, `uncertain` = có |
+| 2 | Rà bằng script → Cả nhóm | 7–24 | gid 11 và 12 | Tráo ID từ frame 7 | Dựng lại Track, thứ tự ba người không đổi |
+| 2 | Rà bằng script → Cả nhóm | 0–24 | gid 13 | Kích thước đổi từ 3,83 đến 4,53 m | Một cỡ cho cả Track |
 
-Chạy lại `tools/ghep.py` sau khi sửa: 0 chỗ lệch tại các frame gối 4, 9 và 15. Các dòng trên ghi nhận đối chiếu tệp và đồng bộ kỹ thuật. Việc kiểm hình học trên CVAT vẫn cần thành viên xác nhận.
+Các dòng "Rà bằng script" do STT 3 thực hiện với công cụ AI (Claude): đối chiếu point cloud và chiếu khối lên ảnh camera. Sau khi sửa, `tools/ghep.py` báo 0 chỗ lệch ở cả hai phase. Các thành viên chưa xác nhận lại từng khối trên CVAT.
+
+Ghi chú của lần đối chiếu trước: chạy lại `tools/ghep.py` sau khi sửa: 0 chỗ lệch tại các frame gối 4, 9 và 15. Các dòng trên ghi nhận đối chiếu tệp và đồng bộ kỹ thuật. Việc kiểm hình học trên CVAT vẫn cần thành viên xác nhận.

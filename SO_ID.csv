@@ -1,20 +1,21 @@
 gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
-1,Pedestrian,25 frame hiện diện,0,24,
-2,Pedestrian,25 frame hiện diện,0,24,
-3,Pedestrian,25 frame hiện diện,0,24,
-4,Pedestrian,24 frame hiện diện,0,24,
-5,Pedestrian,13 frame hiện diện,0,12,
-6,Car,25 frame hiện diện,0,24,
-7,Car,24 frame hiện diện,0,24,
-8,Pedestrian,23 frame hiện diện,0,24,
-9,Truck,15 frame hiện diện,0,15,
-10,Pedestrian,24 frame hiện diện,1,24,
-11,Pedestrian,24 frame hiện diện,1,24,
-12,Pedestrian,23 frame hiện diện,1,24,
-13,Car,19 frame hiện diện,2,21,
-14,Pedestrian,15 frame hiện diện,6,20,
-15,Pedestrian,15 frame hiện diện,6,20,
-16,Cyclist,11 frame hiện diện,8,18,
-17,Pedestrian,13 frame hiện diện,12,24,
-18,Pedestrian,2 frame hiện diện,23,24,
-19,Pedestrian,2 frame hiện diện,23,24,
+1,Pedestrian,"người áo trắng, đi đầu bên trái hàng 5 người vỉa hè phải",0,12,STT 3
+2,Pedestrian,"người áo nâu, ngoài cùng bên phải hàng 5 người",0,4,STT 3
+3,Pedestrian,"người áo xám đeo túi, hàng 5 người",0,7,STT 3
+4,Pedestrian,"người tóc dài áo nâu, hàng 5 người",0,8,STT 3
+5,Pedestrian,"người áo khoác đen, thứ hai từ trái hàng 5 người",0,9,STT 3
+6,Car,"hatchback xanh đậm đỗ bên trái, gần nhất",0,13,STT 3
+7,Car,"Mercedes xanh đen đỗ bên trái, thứ hai",0,19,STT 3
+8,Pedestrian,"người áo trắng đi riêng, phía xa sau hàng 5 người",0,15,STT 3
+9,Truck,"xe buýt trắng đỏ chạy trước, gán Truck",0,24,STT 3
+10,Pedestrian,"người áo xanh đậm, nhóm 3 người đi ngược chiều",0,24,STT 3
+11,Pedestrian,"người áo đen quần soóc, giữa nhóm 3 người",0,24,STT 3
+12,Pedestrian,"người áo sơ mi kẻ, nhóm 3 người",0,24,STT 3
+13,Van,VW xanh lam chạy ngược chiều,1,22,STT 3
+14,Pedestrian,"người đi sát tường, cặp sau dãy xe đỗ",0,17,STT 3
+15,Pedestrian,"người đi phía ngoài, cặp sau dãy xe đỗ",0,18,STT 3
+16,Cyclist,"người đạp xe ngược chiều, làn trái",0,13,STT 3
+17,Car,"xe đen mui thấp đỗ bên trái, thứ ba",0,24,STT 3
+18,Pedestrian,"người ở xa đi lại gần, phía phải",17,23,STT 3
+19,Pedestrian,"người ở xa đi lại gần, phía trái",17,24,STT 3
+20,Car,"xe nhỏ đen đỗ bên trái, xa nhất",4,24,STT 3

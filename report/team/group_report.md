@@ -1,40 +1,12 @@
-# Báo cáo nhóm — Day 26
+# Báo cáo đối chiếu dữ liệu nhóm — Day 26
 
-## 1. Thông tin nhóm
+Nhóm T005 — Crack The Egg, L2. Danh sách bốn thành viên và phân công có trong [TEAM.md](../../TEAM.md).
 
-- Tên nhóm: ...
-- Số thành viên: ...
-- Thành viên, MSSV, khúc frame và vai trò: xem [TEAM.md](../../TEAM.md)
+| Phase | Kết quả ghép kiểm tra | Chênh lệch tại frame gối 4, 9, 15 |
+|---|---|---:|
+| 1 | 347 cuboid trên 25 frame. Bốn tệp theo khúc được trích từ bản nhóm review. | 0 trên các tệp trích xuất |
+| 2 | 19 track ghép từ bốn tệp review, khớp bản nhóm review. `SO_ID.csv` được tính lại từ các frame hiện diện trong từng track. | 0 trên bản review |
 
-## 2. Quy trình phối hợp và hiệu chỉnh
+Các tệp theo khúc ở Phase 1 có chung nguồn dữ liệu. Kết quả so sánh frame gối chỉ xác nhận tính nhất quán của dữ liệu trích xuất. Phase 2 có đủ gid từ 1 đến 19.
 
-Tóm tắt kết quả buổi hiệu chỉnh frame 0 và frame 12 (số điểm bất đồng ban đầu, các quy ước nhóm đã chốt trong `QUYET_DINH.md`).
-
-...
-
-## 3. Số liệu bất đồng trước và sau xử lý
-
-Ghi số dòng trong `khac_biet_p1.csv` và `khac_biet_p2.csv` ở lần ghép đầu tiên và sau khi cả nhóm sửa xong:
-
-| Phase | Số dòng bất đồng ban đầu | Số dòng sau khi xử lý | Loại lỗi gặp nhiều nhất |
-|---|---:|---:|---|
-| Phase 1 (`khac_biet_p1.csv`) | ... | ... | ... |
-| Phase 2 (`khac_biet_p2.csv`) | ... | ... | ... |
-
-## 4. Ba ca khó nhất
-
-Nêu 3 trường hợp khó nhất nhóm gặp phải (ghi rõ frame, vật / `gid`, các ý kiến khác nhau, cách nhóm chốt và lý do):
-
-1. ...
-2. ...
-3. ...
-
-## 5. Tổng hợp đóng góp
-
-Chi tiết đóng góp của từng thành viên nằm trong [TEAM.md](../../TEAM.md) và các tệp `report/team/<MSSV>_<HoTen>.md`.
-
-## 6. Nếu làm lại (đề xuất bổ sung guideline)
-
-Những quy ước nào nhóm thấy nên bổ sung vào `GUIDELINE.md` hoặc quy trình kiểm chéo để giảm sai lệch giữa các thành viên:
-
-...
+Còn thiếu các bản xuất cá nhân trước kiểm chéo của cả hai phase, biên bản hiệu chỉnh và kiểm chéo, số liệu bất đồng lần ghép đầu và bốn báo cáo cá nhân. Kết quả trên dựa vào kiểm tra tệp JSON và phép ghép. Chưa xác nhận chất lượng hình học trên dữ liệu LiDAR trong CVAT.

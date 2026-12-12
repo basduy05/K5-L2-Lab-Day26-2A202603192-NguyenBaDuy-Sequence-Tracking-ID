@@ -22,7 +22,7 @@ Phụ trách khúc 15–24, đồng bộ frame gối, ghi biên bản kiểm ch�
 
 ## 4. Bằng chứng
 
-- [Bản gốc Phase 1](../../nop_bai/p1/goc/4.json) và [bản nháp chung Phase 2 dùng để đối chiếu](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/c879875c857062195d0787f65330f3e586537189/nop_bai/p2/4.json).
+- [Bản gốc Phase 1](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/ce5921625cc0ab1cacc16395e2a4b3a6fc6151d0/nop_bai/p1/goc/4.json) và [bản nháp chung Phase 2 dùng để đối chiếu](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/c879875c857062195d0787f65330f3e586537189/nop_bai/p2/4.json).
 - Bản sau thống nhất gồm [Phase 1](../../nop_bai/p1/4.json) và [Phase 2](../../nop_bai/p2/4.json).
 - Xem thêm [sổ quyết định](../../QUYET_DINH.md), [sổ ID](../../SO_ID.csv), [biên bản kiểm chéo](../../KIEM_CHEO.md) và [báo cáo nhóm](group_report.md).
 

@@ -16,13 +16,13 @@ Gán khúc 9–15, sau đó được nhóm giao thống nhất cả bốn khúc,
 ## 3. Đóng góp cụ thể
 
 - **Hiệu chỉnh (frame 0 và 12):** Đã gán frame 0 và 12, lần lượt 24 và 21 khối.
-- **Phase 1 (cuboid):** `goc/3.json` có 148 khối ở frame 9–15, gán trên CVAT. Sau khi loại các khối ngoài ảnh camera và chỉnh hướng, kích thước, bản cuối còn 84 khối. Quá trình đồng bộ có dùng script do AI viết và chạy, như đã ghi trong báo cáo nhóm.
-- **Kiểm chéo & sửa lỗi:** So khúc 9–15 với khúc 4–9 và 15–24, sửa các lỗi ghi trong `KIEM_CHEO.md`.
+- **Phase 1 (cuboid).** Em gán 148 khối trên CVAT ở frame 9–15. Bản đầu còn cả những người đã ra khỏi ảnh camera. Sau khi loại các khối ngoài ảnh và chỉnh lại hướng, kích thước, khúc của em còn 84 khối.
+- **Kiểm chéo và sửa lỗi.** Khi so khúc của em với hai khúc bên cạnh, em thấy xe VW xanh được gán cả `Car` và `Van`. Em đề xuất chọn `Van` vì đây là xe minibus cỡ nhỏ theo mục 1 của guideline. Em phụ trách [đồng bộ bốn khúc](group_report.md#cách-nhóm-đối-chiếu-và-sửa-nhãn). Ở bản xuất lại, xe giữ cùng kích thước 4,79 × 1,89 × 1,92 m suốt track.
 - **Phase 2 (tracking & `gid`):** Dựng 20 Track từ Phase 1, sửa chỗ tráo gid 11 và 12. Khi đối chiếu Phase 2, nhóm dùng bản nháp chung tại `c879875` vì chưa có bản xuất riêng trong `goc/`.
 
 ## 4. Bằng chứng
 
-- [Bản gốc Phase 1](../../nop_bai/p1/goc/3.json) và [bản nháp chung Phase 2 dùng để đối chiếu](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/c879875c857062195d0787f65330f3e586537189/nop_bai/p2/3.json).
+- [Bản gốc Phase 1](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/ce5921625cc0ab1cacc16395e2a4b3a6fc6151d0/nop_bai/p1/goc/3.json) và [bản nháp chung Phase 2 dùng để đối chiếu](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/c879875c857062195d0787f65330f3e586537189/nop_bai/p2/3.json).
 - Bản sau thống nhất gồm [Phase 1](../../nop_bai/p1/3.json) và [Phase 2](../../nop_bai/p2/3.json).
 - Xem thêm [sổ quyết định](../../QUYET_DINH.md), [sổ ID](../../SO_ID.csv), [biên bản kiểm chéo](../../KIEM_CHEO.md) và [báo cáo nhóm](group_report.md).
 

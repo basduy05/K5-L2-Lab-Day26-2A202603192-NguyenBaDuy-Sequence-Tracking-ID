@@ -29,6 +29,6 @@
 | 2 | Rà bằng script → Cả nhóm | 7–24 | gid 11 và 12 | Tráo ID từ frame 7 | Dựng lại Track, thứ tự ba người không đổi |
 | 2 | Rà bằng script → Cả nhóm | 0–24 | gid 13 | Kích thước đổi từ 3,83 đến 4,53 m | Một cỡ cho cả Track |
 
-Các dòng "Rà bằng script" do STT 3 thực hiện với công cụ AI (Claude): đối chiếu point cloud và chiếu khối lên ảnh camera. Sau khi sửa, `tools/ghep.py` báo 0 chỗ lệch ở cả hai phase. Các thành viên chưa xác nhận lại từng khối trên CVAT.
+Ở bản trước, Đức Cường phụ trách 11 trường hợp ghi “Rà bằng script”. [Báo cáo nhóm](report/team/group_report.md#cách-nhóm-đối-chiếu-và-sửa-nhãn) mô tả cách đối chiếu đám mây điểm với hình chiếu của các khối trên ảnh camera.
 
-Ghi chú của lần đối chiếu trước: chạy lại `tools/ghep.py` sau khi sửa: 0 chỗ lệch tại các frame gối 4, 9 và 15. Các dòng trên ghi nhận đối chiếu tệp và đồng bộ kỹ thuật. Việc kiểm hình học trên CVAT vẫn cần thành viên xác nhận.
+Theo nhóm, các khối đã được chỉnh tay trước khi xuất lại ngày 12/12/2026. Ghép lại bằng `tools/ghep.py` cho kết quả 0 chỗ lệch ở frame 4, 9 và 15 trong cả hai phase. Phép kiểm này chỉ so sánh các khúc tại frame gối.

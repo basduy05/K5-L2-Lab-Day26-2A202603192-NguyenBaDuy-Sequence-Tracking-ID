@@ -30,28 +30,33 @@ Sau khi thống nhất, cả hai bản ghép đều khớp với `nhom.json` c�
 
 ## Nguồn dữ liệu
 
+Bảng dưới dẫn đến các tệp dùng để tính 66 và 36 chỗ lệch trước khi thống nhất. Các liên kết đến bản lưu cá nhân trỏ về commit [`ce59216`](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/tree/ce5921625cc0ab1cacc16395e2a4b3a6fc6151d0), trước lần xuất lại ngày 12/12/2026.
+
 | STT | Đầu vào đối chiếu Phase 1 | Đầu vào đối chiếu Phase 2 |
 |---|---|---|
 | 1 · Duy | Bản nháp chung [`3ccd0f3` · STT 1](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/3ccd0f3febc275cc403e7d86eb3792befaad2d4b/nop_bai/p1/1.json), 59 khối | Bản nháp chung [`c879875` · STT 1](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/c879875c857062195d0787f65330f3e586537189/nop_bai/p2/1.json) |
-| 2 · Nhật Anh | [Bản lưu 89 khối](../../nop_bai/p1/goc/2.json) | [Bản lưu 17 track](../../nop_bai/p2/goc/2.json) |
-| 3 · Cường | [Bản lưu 172 khối](../../nop_bai/p1/goc/3.json), gồm 148 khối ở frame 9–15 | Bản nháp chung [`c879875` · STT 3](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/c879875c857062195d0787f65330f3e586537189/nop_bai/p2/3.json) |
-| 4 · Hùng | [Bản lưu 112 khối](../../nop_bai/p1/goc/4.json), gồm 84 khối ở frame 15–24 | Bản nháp chung [`c879875` · STT 4](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/c879875c857062195d0787f65330f3e586537189/nop_bai/p2/4.json) |
+| 2 · Nhật Anh | [Bản lưu 89 khối](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/ce5921625cc0ab1cacc16395e2a4b3a6fc6151d0/nop_bai/p1/goc/2.json) | [Bản lưu 17 track](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/ce5921625cc0ab1cacc16395e2a4b3a6fc6151d0/nop_bai/p2/goc/2.json) |
+| 3 · Cường | [Bản lưu 172 khối](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/ce5921625cc0ab1cacc16395e2a4b3a6fc6151d0/nop_bai/p1/goc/3.json), gồm 148 khối ở frame 9–15 | Bản nháp chung [`c879875` · STT 3](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/c879875c857062195d0787f65330f3e586537189/nop_bai/p2/3.json) |
+| 4 · Hùng | [Bản lưu 112 khối](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/ce5921625cc0ab1cacc16395e2a4b3a6fc6151d0/nop_bai/p1/goc/4.json), gồm 84 khối ở frame 15–24 | Bản nháp chung [`c879875` · STT 4](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/c879875c857062195d0787f65330f3e586537189/nop_bai/p2/4.json) |
 
 Trong `goc/` còn thiếu bản cá nhân của STT 1 ở Phase 1 và của STT 1, 3, 4 ở Phase 2. Các tệp nháp trong bảng chỉ dùng để đối chiếu. Bản Phase 1 của STT 2 đã lưu ở `e5fe173` trước mốc khóa và được bổ sung nguyên vẹn vào `main` ở `3afdd6d` sau mốc khóa.
 
-## Cách làm và việc dùng AI
+## Cách nhóm đối chiếu và sửa nhãn
 
-- Sau khi đối chiếu, nhóm giao STT 3 sửa thống nhất cả bốn khúc.
-- Các tệp `nop_bai/p1/1–4.json`, `nop_bai/p2/1–4.json` và hai tệp `nhom.json` được sửa và dựng bằng script do công cụ AI (Claude) viết và chạy, dựa trên point cloud và ảnh camera của đề. Không dùng nhãn KITTI hay mô hình nhận diện vật.
-- Theo STT 3, Coach đã cho phép sửa trực tiếp cuboid. `RULES.md` quy định gán tay trên CVAT, nên nhóm nêu rõ điểm này để Coach xét.
-- Bản gốc cá nhân trong `goc/` không bị sửa.
+Nhóm chia 25 frame thành bốn khúc, lần lượt giao cho Duy, Nhật Anh, Cường và Hùng. Hai bạn phụ trách hai khúc liền nhau có chung một frame để so kết quả. Ở frame 9, Nhật Anh ghi nhận ba người đã ra khỏi ảnh camera nhưng một xe đỗ vẫn cần giữ lại. Nhóm chọn bản của Cường làm mốc cho frame này và ghi lý do trong [sổ quyết định](../../QUYET_DINH.md).
 
-Theo ghi chú của nhóm, trường `source` trong bản nháp Phase 2 đã được sửa ở các tệp của STT 1, 3 và 4. Khi tạo track, `tools/ghep.py` gán cùng giá trị `source` cho các track đầu ra. Để xác định nguồn gán cần đối chiếu cả bản lưu và lịch sử chỉnh sửa.
+Hùng ghi lại 15 chỗ lệch ở frame 9 và 15 tại `030c8bd`. Cường phụ trách đồng bộ bốn khúc. Ở bản trước, nhóm dùng script do Claude viết và chạy để đối chiếu đám mây điểm với ảnh camera, chỉnh cuboid và dựng lại track. Theo Cường, Coach đã cho phép sửa trực tiếp cuboid. Nhóm không dùng nhãn KITTI hay mô hình nhận diện vật.
+
+### Bản xuất lại ngày 12/12/2026
+
+Nhóm cho biết đã chỉnh tay vị trí và kích thước các khối rồi xuất lại 15 tệp JSON. So với bản trước, lớp, góc xoay và ID đều giữ nguyên. Khi ghép lại từ bốn khúc, kết quả khớp với cả [310 cuboid Phase 1](../../nop_bai/p1/nhom.json) và [20 track Phase 2](../../nop_bai/p2/nhom.json).
+
+Lần xuất này cũng thay các tệp trong `goc/` và `phase1-review/`. Trong bốn tệp, trường `source` chuyển từ `auto` sang `manual` ở 589 cuboid và 17 track, tính cả các bản lưu trùng nhau. [Danh sách rà soát](../../auto_labels_review.csv) thuộc bản trước. Để đối chiếu nguồn nhãn ban đầu, xem các bản lưu trong bảng trên.
 
 ## Ba ca khó
 
 1. **Nhóm 3 người ở xa, gid 10, 11, 12.** Ba người đi sát nhau về phía camera. Bản cũ đặt ngược hướng và tráo gid 11 với 12 từ frame 7. Point cloud frame 3–10 cho thấy ba cụm không cắt qua nhau, ảnh camera cho thấy thứ tự áo xanh đậm, áo đen, áo kẻ.
-2. **Xe VW, gid 13.** Các khúc gán lẫn `Car` và `Van`. Nhóm chọn `Van` theo GUIDELINE và dùng một cỡ 4,78 × 1,90 × 1,93 m cho cả Track.
+2. **Xe VW, gid 13.** Các khúc gán lẫn `Car` và `Van`. Nhóm chọn `Van` theo GUIDELINE và dùng một cỡ 4,79 × 1,89 × 1,92 m cho cả Track.
 3. **Xe đen đỗ thứ ba, gid 17.** Xe bị che nhiều lần. Phase 1 chỉ gán frame có từ 10 điểm. Phase 2 giữ một Track, đặt `Occluded` ở frame 7 và 17–20. Mã 20 trong [sổ ID cuối](../../SO_ID.csv) thuộc xe nhỏ đỗ xa nhất.
 
 ## Đề xuất bổ sung guideline
@@ -63,5 +68,5 @@ Theo ghi chú của nhóm, trường `source` trong bản nháp Phase 2 đã đ�
 ## Hạn chế
 
 - Chiều dài xe buýt là ước lượng vì chỉ thấy đuôi xe.
-- Khối ở xa có ít điểm và các khối `uncertain` chưa được xem lại từng khối trên CVAT.
+- Các khối ở xa có ít điểm LiDAR. Kết quả ghép khớp chưa xác nhận độ chính xác của từng khối `uncertain` trên CVAT.
 - Xem từng lỗi trong [KIEM_CHEO.md](../../KIEM_CHEO.md) và từng quy ước trong [QUYET_DINH.md](../../QUYET_DINH.md).

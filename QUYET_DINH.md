@@ -14,7 +14,7 @@ Nhóm T005 · Day 26 · Hoàng Nhật Anh (STT 2) ghi nhận. Các quyết đị
 
 - **Nhận diện ba người.** Theo đối chiếu của nhóm, point cloud từ frame 3 đến 10 cho thấy ba người tách riêng, không đi cắt qua nhau. Ảnh camera ở frame 4, 6, 7 và 9 giữ cùng thứ tự màu áo. Tại frame 9, tâm gần (33.3, −4.6) thuộc áo đen và (33.2, −5.4) thuộc áo kẻ trong bản STT 2.
 - **Duy kiểm tra frame 4.** Đối chiếu hướng đầu xe VW xanh `gid 13` và xe đỗ `gid 7` với các frame sau. Bản nhóm tại `030c8bd` ghi cả hai gần 0° ở frame 4, còn frame 6 lần lượt gần 179° và −176°. Duy phụ trách frame 4 trong bản ghép. Chưa có xác nhận Duy đã sửa.
-- **Xe đỗ mới.** Bản STT 2 có 12, 11, 6, 7, 22 và 51 điểm trong vùng khối lần lượt ở frame 4–9. Giữ khối ở 4, 5, 8, 9. Không thêm khối ở 6, 7. Cường đối chiếu mã 20 với sổ ID toàn nhóm và các khúc tiếp theo.
+- **Xe đỗ mới.** Bản STT 2 cập nhật có 12, 11, 23 và 52 điểm trong khối lần lượt ở frame 4, 5, 8 và 9. Vùng tham chiếu ban đầu ở frame 6 và 7 chỉ có 6 và 7 điểm. Giữ khối ở 4, 5, 8, 9. Không thêm khối ở 6, 7. Cường đối chiếu mã 20 với sổ ID toàn nhóm và các khúc tiếp theo.
 
 ## Dữ liệu hiệu chỉnh đang chờ thống nhất
 

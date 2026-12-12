@@ -52,7 +52,7 @@ Bốn tệp sau được chép nguyên vẹn từ bản lưu `nop_bai.zip` sau m
 
 Nhóm chia 25 frame thành bốn khúc, lần lượt giao cho Duy, Nhật Anh, Cường và Hùng. Hai bạn phụ trách hai khúc liền nhau có chung một frame để so kết quả. Ở frame 9, Nhật Anh ghi nhận ba người đã ra khỏi ảnh camera nhưng một xe đỗ vẫn cần giữ lại. Nhóm chọn bản của Cường làm mốc cho frame này và ghi lý do trong [sổ quyết định](../../QUYET_DINH.md).
 
-Hùng ghi lại 15 chỗ lệch ở frame 9 và 15 tại `030c8bd`. Cường phụ trách đồng bộ bốn khúc. Ở bản trước, nhóm dùng script do Claude viết và chạy để đối chiếu đám mây điểm với ảnh camera, chỉnh cuboid và dựng lại track. Theo Cường, Coach đã cho phép sửa trực tiếp cuboid. Nhóm không dùng nhãn KITTI hay mô hình nhận diện vật.
+Hùng ghi lại 15 chỗ lệch ở frame 9 và 15 tại `030c8bd`. Cường phụ trách đồng bộ bốn khúc. Ở [bản trước](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/95befb73fe26a87d43d130eca46edc12baf47293/report/team/group_report.md#L55), nhóm dùng script để đối chiếu đám mây điểm với ảnh camera, chỉnh cuboid và dựng lại track. Theo Cường, Coach đã cho phép sửa trực tiếp cuboid. Nhóm không dùng nhãn KITTI hay mô hình nhận diện vật.
 
 ### Bản xuất lại ngày 12/12/2026
 

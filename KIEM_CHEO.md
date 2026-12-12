@@ -25,9 +25,18 @@
 | 1 | Rà bằng script → STT 1, 2 | 0–8 | Xe đen đỗ thứ ba | Thiếu | Thêm, trừ frame 7 chỉ có 8 điểm |
 | 1 | Rà bằng script → STT 2 | 5–8 | Người ở mép phải | Đã ra khỏi ảnh camera | Bỏ 5 khối |
 | 1 | Rà bằng script → STT 4 | 16–24 | Xe buýt, 5 người, VW | Kích thước khác với frame 15 | Đưa về một cỡ cho mỗi vật |
-| 1 | Rà bằng script → STT 4 | 17–18 | Hai người ở xa, xe nhỏ xa nhất | Đủ 10 điểm nhưng chưa gán | Thêm, `uncertain` = có |
+| 1 | Rà bằng script → STT 4 | 17–18 | Hai người ở xa, xe nhỏ xa nhất | Đủ 10 điểm nhưng chưa gán | Ban đầu thêm và đánh dấu `uncertain`. Xem kết quả rà 40 m bên dưới |
 | 2 | Rà bằng script → Cả nhóm | 7–24 | gid 11 và 12 | Tráo ID từ frame 7 | Dựng lại Track, thứ tự ba người không đổi |
 | 2 | Rà bằng script → Cả nhóm | 0–24 | gid 13 | Kích thước đổi từ 3,83 đến 4,53 m | Một cỡ cho cả Track |
+
+## Rà lại theo khoảng cách
+
+| Phase | Khúc | Frame | Vật | Kết quả đo | Đã sửa |
+|---|---|---|---|---|---|
+| 1 và 2 | 15–24 | 17–24 | Hai người, gid cũ 18 và 19 | Mép gần nhất cách gốc tọa độ trên 47 m | Bỏ 13 cuboid Phase 1 và hai track Phase 2 |
+| 1 và 2 | 15–24 | 20–24 | Xe buýt, gid 9 | Không có điểm trong bán kính 40 m | Bỏ 5 cuboid và đặt `Outside` ở frame 20 |
+| 1 và 2 | Các khúc liên quan | 1, 4–7, 16–19 | VW, xe nhỏ, xe buýt | Tâm ngoài 40 m nhưng có 25–545 điểm trong vùng | Giữ nguyên hình học của 9 khối |
+| 2 | Cả bốn khúc | 4–24 | Xe nhỏ đỗ xa nhất | Dãy ID bị khuyết sau khi bỏ hai người | Đổi 20 thành 18 và cập nhật sổ ID |
 
 Ở bản trước, Đức Cường phụ trách 11 trường hợp ghi “Rà bằng script”. [Báo cáo nhóm](report/team/group_report.md#cách-nhóm-đối-chiếu-và-sửa-nhãn) mô tả cách đối chiếu đám mây điểm với hình chiếu của các khối trên ảnh camera.
 

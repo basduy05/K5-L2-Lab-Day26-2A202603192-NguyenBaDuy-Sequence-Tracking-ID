@@ -19,6 +19,8 @@ Số thứ tự (`STT`) trong bảng này khớp với tên tệp cá nhân `1.j
 
 ## Cá nhân
 
+Các bản lưu trong `goc/` gồm cả tệp đã xuất lại và tệp khôi phục từ bản nháp. Xem [nguồn dữ liệu và các giới hạn khi đối chiếu](report/team/group_report.md#nguồn-dữ-liệu).
+
 Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/team/` theo quy tắc `MSSV_HoTen.md` (không dấu, không khoảng trắng).
 
 ### NguyenBaDuy-2A202603192
@@ -37,10 +39,10 @@ Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/tea
 
 - **STT & khúc phụ trách:** STT 3 — Frame `9–15` (gối Frame 9 với STT 2, Frame 15 với STT 4)
 - **Vai trò & phần việc cụ thể:** Giữ sổ ID — quản lý `SO_ID.csv` cho toàn bộ 25 frame, điều phối cấp `gid` liên tiếp không trùng/thiếu, kiểm chéo khúc `15–24`, nối tiếp & cấp `gid` khúc `9–15`.
-- **Bằng chứng:** [Bản gốc Phase 1](nop_bai/p1/goc/3.json), [Phase 1](nop_bai/p1/3.json), [Phase 2](nop_bai/p2/3.json), [sổ ID](SO_ID.csv) và [báo cáo cá nhân](report/team/2A202603040_NguyenDucCuong.md).
+- **Bằng chứng:** [Bản lưu Phase 1](nop_bai/p1/goc/3.json), [Phase 1](nop_bai/p1/3.json), [Phase 2](nop_bai/p2/3.json), [sổ ID](SO_ID.csv) và [báo cáo cá nhân](report/team/2A202603040_NguyenDucCuong.md).
 
 ### PhamManhHung-2A202603240
 
 - **STT & khúc phụ trách:** STT 4 — Frame `15–24` (gối Frame 15 với STT 3)
 - **Vai trò & phần việc cụ thể:** QC kiêm Kiểm hướng/kích thước & Viết báo cáo nhóm — quản lý `KIEM_CHEO.md`, rà lệch kích thước/hướng ở frame gối và `khac_biet*.csv`, kiểm chéo khúc `0–4`, nối tiếp & cấp `gid` khúc `15–24`, tổng hợp `report/team/group_report.md`.
-- **Bằng chứng:** [Bản gốc Phase 1](nop_bai/p1/goc/4.json), [Phase 1](nop_bai/p1/4.json), [Phase 2](nop_bai/p2/4.json), [biên bản kiểm chéo](KIEM_CHEO.md), [báo cáo nhóm](report/team/group_report.md) và [báo cáo cá nhân](report/team/2A202603240_PhamManhHung.md).
+- **Bằng chứng:** [Bản lưu Phase 1](nop_bai/p1/goc/4.json), [Phase 1](nop_bai/p1/4.json), [Phase 2](nop_bai/p2/4.json), [biên bản kiểm chéo](KIEM_CHEO.md), [báo cáo nhóm](report/team/group_report.md) và [báo cáo cá nhân](report/team/2A202603240_PhamManhHung.md).

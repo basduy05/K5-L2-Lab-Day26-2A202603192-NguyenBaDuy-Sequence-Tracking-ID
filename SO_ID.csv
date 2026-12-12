@@ -7,7 +7,7 @@ gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
 6,Car,"hatchback xanh đậm đỗ bên trái, gần nhất",0,13,STT 3
 7,Car,"Mercedes xanh đen đỗ bên trái, thứ hai",0,19,STT 3
 8,Pedestrian,"người áo trắng đi riêng, phía xa sau hàng 5 người",0,15,STT 3
-9,Truck,"xe buýt trắng đỏ chạy trước, gán Truck",0,24,STT 3
+9,Truck,"xe buýt trắng đỏ chạy trước, gán Truck",0,19,STT 3
 10,Pedestrian,"người áo xanh đậm, nhóm 3 người đi ngược chiều",0,24,STT 3
 11,Pedestrian,"người áo đen quần soóc, giữa nhóm 3 người",0,24,STT 3
 12,Pedestrian,"người áo sơ mi kẻ, nhóm 3 người",0,24,STT 3
@@ -16,6 +16,4 @@ gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
 15,Pedestrian,"người đi phía ngoài, cặp sau dãy xe đỗ",0,18,STT 3
 16,Cyclist,"người đạp xe ngược chiều, làn trái",0,13,STT 3
 17,Car,"xe đen mui thấp đỗ bên trái, thứ ba",0,24,STT 3
-18,Pedestrian,"người ở xa đi lại gần, phía phải",17,23,STT 3
-19,Pedestrian,"người ở xa đi lại gần, phía trái",17,24,STT 3
-20,Car,"xe nhỏ đen đỗ bên trái, xa nhất",4,24,STT 3
+18,Car,"xe nhỏ đen đỗ bên trái, xa nhất",4,24,STT 3

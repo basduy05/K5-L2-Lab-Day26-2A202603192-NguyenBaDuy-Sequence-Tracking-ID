@@ -6,7 +6,7 @@ Nhóm T005 — Crack The Egg, L2. Phân công trong [TEAM.md](../../TEAM.md).
 
 | Chỉ tiêu | Phase 1 | Phase 2 |
 |---|---:|---:|
-| Số lượng trong bản ghép cuối | 310 cuboid | 20 Track |
+| Số lượng trong bản ghép cuối | [292 cuboid](../../nop_bai/p1/nhom.json) | [18 track](../../nop_bai/p2/nhom.json) |
 | Chỗ lệch khi ghép thử từ bản lưu và bản nháp lịch sử | 66 | 36 |
 | Chỗ lệch sau khi thống nhất | 0 | 0 |
 
@@ -39,7 +39,14 @@ Bảng dưới dẫn đến các tệp dùng để tính 66 và 36 chỗ lệch 
 | 3 · Cường | [Bản lưu 172 khối](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/ce5921625cc0ab1cacc16395e2a4b3a6fc6151d0/nop_bai/p1/goc/3.json), gồm 148 khối ở frame 9–15 | Bản nháp chung [`c879875` · STT 3](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/c879875c857062195d0787f65330f3e586537189/nop_bai/p2/3.json) |
 | 4 · Hùng | [Bản lưu 112 khối](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/ce5921625cc0ab1cacc16395e2a4b3a6fc6151d0/nop_bai/p1/goc/4.json), gồm 84 khối ở frame 15–24 | Bản nháp chung [`c879875` · STT 4](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/c879875c857062195d0787f65330f3e586537189/nop_bai/p2/4.json) |
 
-Trong `goc/` còn thiếu bản cá nhân của STT 1 ở Phase 1 và của STT 1, 3, 4 ở Phase 2. Các tệp nháp trong bảng chỉ dùng để đối chiếu. Bản Phase 1 của STT 2 đã lưu ở `e5fe173` trước mốc khóa và được bổ sung nguyên vẹn vào `main` ở `3afdd6d` sau mốc khóa.
+Bản Phase 1 của STT 2 đã lưu ở `e5fe173` trước mốc khóa và được bổ sung vào `main` ở `3afdd6d` sau mốc khóa.
+
+### Bốn tệp khôi phục từ nop_bai.zip
+
+Bốn tệp sau được chép nguyên vẹn từ bản lưu `nop_bai.zip` sau mốc Phase 1. Chưa có bằng chứng xác nhận đây là bản xuất độc lập trước kiểm chéo của từng người.
+
+- [Phase 1 của STT 1](../../nop_bai/p1/goc/1.json) có 59 khối trùng hình học với bản nháp `3ccd0f3`. Có 38 khối ghi `source=auto` trong bản lưu nhưng ghi `manual` trong bản nháp.
+- Ba tệp Phase 2 của [STT 1](../../nop_bai/p2/goc/1.json), [STT 3](../../nop_bai/p2/goc/3.json) và [STT 4](../../nop_bai/p2/goc/4.json) trùng từng byte với bản nháp chung `c879875`. Các tệp có lần lượt 59, 109 và 137 cuboid mang `gid`, chưa gộp thành track.
 
 ## Cách nhóm đối chiếu và sửa nhãn
 
@@ -49,15 +56,21 @@ Hùng ghi lại 15 chỗ lệch ở frame 9 và 15 tại `030c8bd`. Cường ph�
 
 ### Bản xuất lại ngày 12/12/2026
 
-Nhóm cho biết đã chỉnh tay vị trí và kích thước các khối rồi xuất lại 15 tệp JSON. So với bản trước, lớp, góc xoay và ID đều giữ nguyên. Khi ghép lại từ bốn khúc, kết quả khớp với cả [310 cuboid Phase 1](../../nop_bai/p1/nhom.json) và [20 track Phase 2](../../nop_bai/p2/nhom.json).
+Nhóm cho biết đã chỉnh tay vị trí và kích thước các khối rồi xuất lại 15 tệp JSON. So với bản trước, lớp, góc xoay và ID đều giữ nguyên. Bản trước khi rà phạm vi 40 m có [310 cuboid Phase 1](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/ee61218dc7bd8cd7c7b3a6008e4505c3dd76352a/nop_bai/p1/nhom.json) và [20 track Phase 2](https://github.com/basduy05/K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID/blob/ee61218dc7bd8cd7c7b3a6008e4505c3dd76352a/nop_bai/p2/nhom.json).
 
 Lần xuất này cũng thay các tệp trong `goc/` và `phase1-review/`. Trong bốn tệp, trường `source` chuyển từ `auto` sang `manual` ở 589 cuboid và 17 track, tính cả các bản lưu trùng nhau. [Danh sách rà soát](../../auto_labels_review.csv) thuộc bản trước. Để đối chiếu nguồn nhãn ban đầu, xem các bản lưu trong bảng trên.
+
+### Kiểm tra phạm vi 40 m
+
+Bản sửa dùng script để đếm điểm LiDAR trong từng khối theo khoảng cách ngang từ gốc tọa độ. Với vật nằm vắt qua ranh giới, bản sửa giữ khối khi có ít nhất 10 điểm trong bán kính 40 m. Chín khối có tâm ngoài ranh giới vẫn có từ 25 đến 545 điểm trong vùng.
+
+Ở khúc 15–24, hai người đi bộ ở xa và xe buýt từ frame 20 đều nằm hoàn toàn ngoài vùng. Phase 1 giảm 13 khối người và 5 khối xe. Phase 2 bỏ hai track người, đặt `Outside` cho xe buýt tại frame 20 và đổi mã xe nhỏ từ 20 sang 18 để dãy ID liên tục. Các khối giữ lại vẫn có tọa độ, kích thước và hướng như trước. Xem [biên bản kiểm chéo](../../KIEM_CHEO.md).
 
 ## Ba ca khó
 
 1. **Nhóm 3 người ở xa, gid 10, 11, 12.** Ba người đi sát nhau về phía camera. Bản cũ đặt ngược hướng và tráo gid 11 với 12 từ frame 7. Point cloud frame 3–10 cho thấy ba cụm không cắt qua nhau, ảnh camera cho thấy thứ tự áo xanh đậm, áo đen, áo kẻ.
 2. **Xe VW, gid 13.** Các khúc gán lẫn `Car` và `Van`. Nhóm chọn `Van` theo GUIDELINE và dùng một cỡ 4,79 × 1,89 × 1,92 m cho cả Track.
-3. **Xe đen đỗ thứ ba, gid 17.** Xe bị che nhiều lần. Phase 1 chỉ gán frame có từ 10 điểm. Phase 2 giữ một Track, đặt `Occluded` ở frame 7 và 17–20. Mã 20 trong [sổ ID cuối](../../SO_ID.csv) thuộc xe nhỏ đỗ xa nhất.
+3. **Xe đen đỗ thứ ba, gid 17.** Xe bị che nhiều lần. Phase 1 chỉ gán frame có từ 10 điểm. Phase 2 giữ một Track, đặt `Occluded` ở frame 7 và 17–20. Mã 18 trong [sổ ID cuối](../../SO_ID.csv) thuộc xe nhỏ đỗ xa nhất.
 
 ## Đề xuất bổ sung guideline
 

@@ -16,9 +16,9 @@ Phụ trách khúc 15–24, đồng bộ frame gối, ghi biên bản kiểm ch�
 ## 3. Đóng góp cụ thể
 
 - **Hiệu chỉnh (frame 0 và 12):** Có frame 0 và 12 trong `goc/4.json`, lần lượt 17 và 11 khối.
-- **Phase 1 (cuboid):** `goc/4.json` có 84 khối ở frame 15–24. Tệp có tổng cộng 112 khối. Bản cuối có 87 khối.
+- **Phase 1 (cuboid):** `goc/4.json` có 84 khối ở frame 15–24. Tệp có tổng cộng 112 khối. Khúc này có 87 khối trước khi rà 40 m. Sau khi bỏ 13 khối người đi bộ và 5 khối xe buýt ngoài phạm vi, còn 69 khối.
 - **Kiểm chéo & sửa lỗi:** Đo 15 chỗ lệch ở frame 9 và 15, đồng bộ theo `3.json` và ghi vào `KIEM_CHEO.md`. Sau đó STT 3 thống nhất kích thước frame 16–24.
-- **Phase 2 (tracking & `gid`):** Khi đối chiếu Phase 2, nhóm dùng bản nháp chung tại `c879875` vì chưa có bản xuất riêng trong `goc/`.
+- **Phase 2 (tracking & `gid`):** [Tệp khôi phục](../../nop_bai/p2/goc/4.json) trùng với bản nháp chung tại `c879875`. Khúc 15–24 sau khi rà còn 11 track. Xe buýt được đánh dấu `Outside` ở frame 20.
 
 ## 4. Bằng chứng
 

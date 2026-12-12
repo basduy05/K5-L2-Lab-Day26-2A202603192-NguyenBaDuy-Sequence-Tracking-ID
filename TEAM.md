@@ -2,35 +2,45 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm:
-- Lớp / Level:
-- Repo nhóm: `K5-<Level>-DAY26-<TenNhom>-SequenceTrackingID`
+- Tên nhóm: Nhom-Day26-L2 *(cập nhật đúng mã nhóm nếu lớp cấp số nhóm)*
+- Lớp / Level: L2
+- Repo nhóm: `K5-L2-Lab-Day26-2A202603192-NguyenBaDuy-Sequence-Tracking-ID`
 
 ## Thành viên
 
-Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nhân `1.json`, `2.json`... và khúc frame theo [PHOI_HOP.md](PHOI_HOP.md).
+Số thứ tự (`STT`) trong bảng này khớp với tên tệp cá nhân `1.json`, `2.json`, `3.json`, `4.json` và khúc frame theo [PHOI_HOP.md](PHOI_HOP.md).
 
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
-|   1 | ...    | ...  | ...   | 0–4          | Trưởng nhóm |
-|   2 | ...    | ...  | ...   | 4–9          | Giữ guideline |
-|   3 | ...    | ...  | ...   | 9–15         | Giữ sổ ID |
-|   4 | ...    | ...  | ...   | 15–24        | QC (kiêm viết báo cáo & kiểm hướng/kích thước nếu nhóm 4) |
-
-*(Nếu nhóm 5 hoặc 6 người, thêm dòng 5, 6 và cập nhật cột `Khúc (frame)` đúng theo bảng chia khúc trong `PHOI_HOP.md`.)*
+|   1 | Nguyễn Bá Duy | 2A202603192 | basduy05@users.noreply.github.com | 0–4 | Trưởng nhóm |
+|   2 | Hoàng Nhật Anh | 2A202603183 | *(cập nhật)* | 4–9 | Giữ guideline |
+|   3 | Nguyễn Đức Cường | 2A202603040 | *(cập nhật)* | 9–15 | Giữ sổ ID |
+|   4 | Phạm Mạnh Hùng | 2A202603240 | *(cập nhật)* | 15–24 | QC (kiêm viết báo cáo & kiểm hướng/kích thước) |
 
 ## Cá nhân
 
-Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/team/` theo dạng:
+Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/team/` theo quy tắc `MSSV_HoTen.md` (không dấu, không khoảng trắng).
 
-```text
-report/team/<MSSV>_<HoTen>.md
-```
+### NguyenBaDuy-2A202603192
 
-Ví dụ: `report/team/20241234_NguyenVanAn.md`.
+- **STT & khúc phụ trách:** STT 1 — Frame `0–4` (gối Frame 4 với STT 2)
+- **Vai trò & phần việc cụ thể:** Trưởng nhóm — quản lý repo nhóm, `TEAM.md`, chạy `tools/ghep.py` & `tools/kiem_tra.py`, push mốc `Phase 1` và nộp cuối, kiểm chéo khúc `4–9`, khởi phát `gid` khúc `0–4`.
+- **Bằng chứng:** `nop_bai/p1/goc/1.json`, `nop_bai/p1/1.json`, `nop_bai/p1/nhom.json`, `nop_bai/p2/goc/1.json`, `nop_bai/p2/1.json`, `nop_bai/p2/nhom.json`, `report/team/2A202603192_NguyenBaDuy.md`.
 
-### <HoVaTen>-<MSSV>
+### HoangNhatAnh-2A202603183
 
-- **STT & khúc phụ trách:** ...
-- **Vai trò & phần việc cụ thể:** ...
-- **Bằng chứng:** `nop_bai/p1/goc/<số>.json`, `nop_bai/p2/goc/<số>.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+- **STT & khúc phụ trách:** STT 2 — Frame `4–9` (gối Frame 4 với STT 1, Frame 9 với STT 3)
+- **Vai trò & phần việc cụ thể:** Giữ guideline — quản lý `QUYET_DINH.md`, chốt quy ước sau hiệu chỉnh frame 0 & 12 và các ca khó phát sinh, kiểm chéo khúc `9–15`, nối tiếp & cấp `gid` khúc `4–9`.
+- **Bằng chứng:** `nop_bai/p1/goc/2.json`, `nop_bai/p1/2.json`, `nop_bai/p2/goc/2.json`, `nop_bai/p2/2.json`, `QUYET_DINH.md`, `report/team/2A202603183_HoangNhatAnh.md`.
+
+### NguyenDucCuong-2A202603040
+
+- **STT & khúc phụ trách:** STT 3 — Frame `9–15` (gối Frame 9 với STT 2, Frame 15 với STT 4)
+- **Vai trò & phần việc cụ thể:** Giữ sổ ID — quản lý `SO_ID.csv` cho toàn bộ 25 frame, điều phối cấp `gid` liên tiếp không trùng/thiếu, kiểm chéo khúc `15–24`, nối tiếp & cấp `gid` khúc `9–15`.
+- **Bằng chứng:** `nop_bai/p1/goc/3.json`, `nop_bai/p1/3.json`, `nop_bai/p2/goc/3.json`, `nop_bai/p2/3.json`, `SO_ID.csv`, `report/team/2A202603040_NguyenDucCuong.md`.
+
+### PhamManhHung-2A202603240
+
+- **STT & khúc phụ trách:** STT 4 — Frame `15–24` (gối Frame 15 với STT 3)
+- **Vai trò & phần việc cụ thể:** QC kiêm Kiểm hướng/kích thước & Viết báo cáo nhóm — quản lý `KIEM_CHEO.md`, rà lệch kích thước/hướng ở frame gối và `khac_biet*.csv`, kiểm chéo khúc `0–4`, nối tiếp & cấp `gid` khúc `15–24`, tổng hợp `report/team/group_report.md`.
+- **Bằng chứng:** `nop_bai/p1/goc/4.json`, `nop_bai/p1/4.json`, `nop_bai/p2/goc/4.json`, `nop_bai/p2/4.json`, `KIEM_CHEO.md`, `report/team/group_report.md`, `report/team/2A202603240_PhamManhHung.md`.
